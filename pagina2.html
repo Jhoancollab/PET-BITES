@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pet Bites</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* TITULO */
+.titulo {
+    text-align: center;
+    font-size: 60px;
+    margin: 30px 0;
+}
+
+.verde-claro {
+    color: #4ade80;
+}
+
+.verde-oscuro {
+    color: #166534;
+}
+
+/* SECCIONES */
+.seccion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px;
+}
+
+/* INVERTIDO */
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* IMAGENES */
+.seccion img {
+    width: 450px;
+    border-radius: 15px;
+}
+
+/* TEXTOS */
+.texto {
+    max-width: 450px;
+    text-align: center;
+    font-size: 24px;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+/* FINAL */
+.titulo-final {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.barra-final {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* 🔥 CLAVE: los alinea */
+}
+
+/* BOTON ATRAS */
+.boton-atras {
+    padding: 15px 30px;
+    border-radius: 25px;
+    border: 3px solid #166534;
+    background-color: white;
+    color: #166534;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-atras:hover {
+    background-color: #166534;
+    color: white;
+}
+
+/* LADO DERECHO */
+.lado-derecho {
+    text-align: right;
+}
+
+/* CAJA WHATSAPP */
+.whatsapp-box {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ICONO */
+.whatsapp-box img {
+    width: 30px;
+    height: 30px;
+}
+
+/* BOTON CONSULTAR */
+.boton2 {
+    padding: 15px 40px;
+    background-color: #4ade80;
+    color: white;
+    border-radius: 25px;
+    border: 3px solid #166534;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton2:hover {
+    background-color: #166534;
+}
+</style>
+
+</head>
+<body>
+
+<!-- TITULO -->
+<h1 class="titulo">
+    <span class="verde-claro">PET</span>
+    <span class="verde-oscuro"> BITES</span>
+</h1>
+
+<!-- SECCION 1 -->
+<div class="seccion">
+    <img src="Perro_silla.jpg">
+    <div class="texto">
+        No estoy comprando comida, estoy comprando tiempo de vida para mi mascota PET BITES
+    </div>
+</div>
+
+<!-- SECCION 2 -->
+<div class="seccion reverse">
+    <img src="Perro_sentado.jpg">
+    <div class="texto">
+        Las mascotas ahora son parte de la familia, lo que hace que los dueños busquen alimentos más saludables, balanceados y enfocados en su bienestar y calidad de vida.
+    </div>
+</div>
+
+<!-- FINAL -->
+<div class="final">
+
+    <h2 class="titulo-final">Haz tu consulta gratuita!!!!</h2>
+
+    <div class="barra-final">
+
+        <!-- BOTON ATRAS -->
+        <a href="index.html" class="boton-atras">⬅ ATRÁS</a>
+
+        <!-- DERECHA -->
+        <div class="whatsapp-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+            <a href="https://wa.me/59174028339?text=Hola%20estoy%20interesado%20en%20su%20servicio" class="boton2">
+                CONSULTAR
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
